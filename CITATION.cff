@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite the plugin version you used. The accompanying manuscript is listed in the README."
+type: software
+title: "Collaboration Plugin for Minecraft AI"
+authors:
+  - name: "Collaboration plugin contributors"
+repository-code: "https://github.com/Leoxenon/Collaboration-plugin-for-minecraft-ai-EMAS2027"
+license: MIT
+version: "1.0.0"
+keywords:
+  - multi-agent systems
+  - embodied agents
+  - leadership
+  - Minecraft

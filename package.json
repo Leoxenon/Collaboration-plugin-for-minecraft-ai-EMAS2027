@@ -1,0 +1,28 @@
+{
+  "name": "minecraft-ai-collaboration-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Phase-scoped leadership and task coordination for embodied LLM teams in Minecraft",
+  "main": "./main.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/coordination.test.js tests/results.test.js",
+    "results": "node research/report.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Leoxenon/Collaboration-plugin-for-minecraft-ai-EMAS2027.git"
+  },
+  "keywords": [
+    "minecraft",
+    "multi-agent-systems",
+    "embodied-agents",
+    "task-planning",
+    "leadership"
+  ],
+  "author": "Collaboration plugin contributors",
+  "license": "MIT",
+  "dependencies": {
+    "uuid": "^11.1.1"
+  }
+}

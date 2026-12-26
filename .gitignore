@@ -1,0 +1,30 @@
+# Research workspace and private experiment outputs
+/Paper/
+/logs/
+/debug_logs/
+/data/
+*.log
+*.zip
+*.bundle
+*.pdf
+keys.json
+.env
+.env.*
+!.env.example
+
+# Local development
+node_modules/
+coverage/
+dist/
+build/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+/AGENTS.md
+/CLAUDE.md
+/images/flowchart.png

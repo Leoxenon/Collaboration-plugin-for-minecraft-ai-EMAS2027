@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "maxMessageLength": 256,
+  "messageTypes": {
+    "election": {
+      "prefix": "[ElectionBroadcast]",
+      "types": ["ec", "es", "er", "lh", "sq", "sr", "c", "vote_cast", "state_request", "state_response", "leader_step_down"],
+      "priority": "high",
+      "compression": true
+    },
+    "task": {
+      "prefix": "[TaskAssignment]",
+      "types": ["ta", "tc", "tf", "tp", "tr", "tsh", "td", "pp"],
+      "priority": "high",
+      "compression": true,
+      "fragmentation": true
+    },
+    "baseline": {
+      "prefix": "[BaselineTask]",
+      "types": ["bs", "bc", "bf", "bp"],
+      "priority": "high",
+      "compression": true,
+      "fragmentation": true
+    }
+  },
+  "compression": {
+    "enabled": true,
+    "threshold": 128
+  },
+  "fragmentation": {
+    "enabled": true,
+    "maxFragments": 20,
+    "fragmentSize": 140,
+    "reassemblyTimeout": 30000
+  }
+}

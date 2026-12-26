@@ -1,0 +1,41 @@
+{
+  "experiment_mode": "DYNAMIC",
+  "world_seed": 42,
+  "spawn_location": [0, 64, 0],
+  "time_weather_locked": true,
+  "initial_inventory": {
+    "wooden_pickaxe": 1,
+    "stone_pickaxe": 1,
+    "crafting_table": 1,
+    "wooden_axe": 1,
+    "apple": 10
+  },
+  "experiment_settings": {
+    "max_concurrent_tasks": 3,
+    "experiment_timeout_ms": 600000,
+    "base_agent_max_responses": 1,
+    "max_task_retries": 1000,
+    "max_task_description_rewrites": 1000,
+    "max_full_task_replans": 1000,
+    "max_task_replans": 1000,
+    "election_timeout": 30000,
+    "heartbeat_interval": 5000,
+    "active_task_timeout_ms": 180000,
+    "leader_failure_threshold": 5,
+    "enable_recovery_stall_reelection": false,
+    "baseline_max_responses": 5,
+    "baseline_poll_interval_ms": 60000,
+    "baseline_completion_check_min_interval_ms": 10000
+  },
+  "static_coordinator": {
+    "fixed_leader_id": null
+  },
+  "logging": {
+    "level": "DEBUG",
+    "enable_csv_logging": true,
+    "log_directory": "logs"
+  },
+  "advancement_decomposition": {
+    "enabled": false
+  }
+}
